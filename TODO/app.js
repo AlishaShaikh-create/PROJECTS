@@ -26,7 +26,6 @@ button.addEventListener('click',function(event){
     input.value=''
 
 
-
 })
 
 

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency-Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class='Container'>
+
+        <form action="">
+            <h2>Currency-Converter</h2>
+            <label for="amount">Amount</label>
+            <input type="number" name="amount" id="amount">
+            <hr>
+            <div>
+                <label for="from-country">From</label>
+                <select id="from-country" name="from-country">
+                    <option value="">-- Select Country --</option>
+                    <option value="INR">India (INR)</option>
+<option value="USD">United States (USD)</option>
+<option value="GBP">United Kingdom (GBP)</option>
+<option value="CAD">Canada (CAD)</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="to-country">To</label>
+                <select id="to-country" name="to-country">
+                    <option value="">-- Select Country --</option>
+                    <option value="INR">India (INR)</option>
+<option value="USD">United States (USD)</option>
+<option value="GBP">United Kingdom (GBP)</option>
+<option value="CAD">Canada (CAD)</option>
+                </select>
+            </div>
+
+            <hr>
+            <button id="convert" type="Submit">Convert</button>
+            <hr>
+            <h4 id="result"></h4>
+
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
