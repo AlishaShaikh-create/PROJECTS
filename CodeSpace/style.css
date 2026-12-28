@@ -119,6 +119,43 @@ label {
     min-height: 450px;
 }
 
+
+/* Light Theme */
+body.light {
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+body.light header {
+    background-color: #ffffff;
+}
+
+body.light .editor {
+    background-color: #ffffff;
+    border-color: #ddd;
+}
+
+body.light textarea {
+    background-color: #f5f5f5;
+    color: #222;
+    border-color: #ddd;
+}
+
+body.light h1 {
+    color: #222;
+}
+
+body.light .btn {
+    background-color: #e5e5e5;
+    color: #222;
+    border-color: #ccc;
+}
+
+body.light #run {
+    background-color: #7c3aed;
+    color: white;
+}
+
 /* Mobile responsive layout */
 @media (max-width: 768px) {
     nav {

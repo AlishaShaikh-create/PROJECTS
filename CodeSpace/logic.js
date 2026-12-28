@@ -50,3 +50,14 @@ clear.addEventListener('click',function(){
 })
 
 let light = document.getElementById('light');
+
+light.addEventListener('click',function(){
+    let body = document.getElementById('body')
+    body.classList.add('light')
+}
+)
+
+let dark = document.getElementById('dark')
+dark.addEventListener('click',function(){
+    body.classList.remove('light')
+})
