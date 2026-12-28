@@ -61,3 +61,46 @@ let dark = document.getElementById('dark')
 dark.addEventListener('click',function(){
     body.classList.remove('light')
 })
+
+let download = document.getElementById('download')
+download.addEventListener('click',function(){
+    
+    let htmlCode = html_textarea.value
+    let cssCode = css_textarea.value
+    let jsCode = js_textarea.value
+
+    console.log(htmlCode)
+    console.log(cssCode)
+    console.log(jsCode)
+
+    let complete_code = `
+    <html>
+    <head>
+    <style> ${cssCode} </style>
+    </head>
+
+    <body>
+    ${htmlCode}
+    
+    <script>
+    ${jsCode}
+    </script>
+    </body>
+    </html>
+
+    `
+    let blob = new Blob([complete_code], {type:'text/html'})
+    console.log(blob)
+    let fileURL = URL.createObjectURL(blob)
+    console.log(fileURL)
+    let link = document.createElement('a');
+
+    link.href = fileURL;
+    link.download = 'CodeSpace.html';
+    link.click()
+
+setTimeout(() => {
+    URL.revokeObjectURL(fileURL);
+}, 1000);
+
+})
