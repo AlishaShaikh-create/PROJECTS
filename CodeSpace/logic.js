@@ -39,3 +39,14 @@ run.addEventListener('click',function(){
 
 
 let clear = document.getElementById('clear');
+clear.addEventListener('click',function(){
+    console.log("clear button clicked")
+    html_textarea.value = ''
+    css_textarea.value = ''
+    js_textarea.value = ''
+    iframe.srcdoc = ''
+
+
+})
+
+let light = document.getElementById('light');
