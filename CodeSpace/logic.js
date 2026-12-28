@@ -4,6 +4,37 @@ let js_textarea = document.getElementById('js')
 let run = document.getElementById('run')
 let iframe = document.getElementById('live')
 
-function run_clicked(){
-    console.log('run button clicked')
-}
+run.addEventListener('click',function(){
+    console.log("button was clicked")
+    let htmlCode = html_textarea.value
+    let cssCode = css_textarea.value
+    let jsCode = js_textarea.value
+
+    console.log(htmlCode)
+    console.log(cssCode)
+    console.log(jsCode)
+
+    let complete_code = `
+    <html>
+    <head>
+    <style> ${cssCode} </style>
+    </head>
+
+    <body>
+    ${htmlCode}
+    
+    <script>
+    ${jsCode}
+    </script>
+    </body>
+    </html>
+
+    `
+    console.log(complete_code)
+    iframe.srcdoc = complete_code
+
+})
+
+
+
+
