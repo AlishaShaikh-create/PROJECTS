@@ -33,8 +33,9 @@ run.addEventListener('click',function(){
     console.log(complete_code)
     iframe.srcdoc = complete_code
 
+
 })
 
 
 
-
+let clear = document.getElementById('clear');
